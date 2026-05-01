@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Pastel Pink Summer Top",
+    "description": "A lightweight, breathable crochet top perfect for summer days. Hand-stitched with premium cotton yarn.",
+    "price": "₹1,299",
+    "images": ["/images/crochet_top.png", "/images/crochet_top.png", "/images/crochet_top.png"],
+    "video": "",
+    "category": "Apparel",
+    "deliveryTime": "10-15 days"
+  },
+  {
+    "id": 2,
+    "name": "Lavender Dreams Tote",
+    "description": "Spacious and stylish, this lavender tote bag is perfect for your daily essentials. Durable and aesthetic.",
+    "price": "₹899",
+    "images": ["/images/crochet_bag.png", "/images/crochet_bag.png", "/images/crochet_bag.png"],
+    "video": "",
+    "category": "Accessories",
+    "deliveryTime": "10-15 days"
+  },
+  {
+    "id": 3,
+    "name": "Cuddly Bunny Amigurumi",
+    "description": "The perfect gift for little ones or yourself! A soft, handmade bunny plushie that brings joy.",
+    "price": "₹699",
+    "images": ["/images/crochet_bunny.png", "/images/crochet_bunny.png", "/images/crochet_bunny.png"],
+    "video": "",
+    "category": "Plushies",
+    "deliveryTime": "10-15 days"
+  },
+  {
+    "id": 4,
+    "name": "Creamy Chunky Cardigan",
+    "description": "Stay cozy and stylish with this oversized chunky cardigan. Made with soft wool blend yarn.",
+    "price": "₹2,499",
+    "images": ["/images/crochet_cardigan.png", "/images/crochet_cardigan.png", "/images/crochet_cardigan.png"],
+    "video": "",
+    "category": "Apparel",
+    "deliveryTime": "12-18 days"
+  }
+]
